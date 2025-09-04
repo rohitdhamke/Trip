@@ -1,0 +1,49 @@
+
+.main{
+    background: url('https://picsum.photos/1000/1000');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.form-sec{
+    border: 5px double red;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: column;
+    width: fit-content;
+    padding: 30px;
+   
+   
+}
+.form-main-sec{
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.email{
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px;
+    margin: 2px;
+
+}
+.form-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
